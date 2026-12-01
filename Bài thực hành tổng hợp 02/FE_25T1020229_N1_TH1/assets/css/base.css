@@ -1,0 +1,114 @@
+* {
+    margin: 0 auto;
+    padding: 0;
+    font: 14px Arial;
+    /* outline: 1px solid grey; */
+}
+
+.header {
+    display: flex;
+    align-items: center;
+}
+
+.header .nav li {
+    display: inline-block;
+    padding: 0 10px;
+}
+
+.header .nav li a {
+    text-decoration: none;
+    list-style-type: none;
+    color: gray;
+}
+
+.main {
+    text-align: center;
+}
+
+.main .slider>img {
+    width: 100%;
+}
+
+.main .container-about .about-cty,
+.main .list-house .list-house-item {
+    display: inline-block;
+    position: relative;
+}
+.main .container-about{
+    font-size: 0px;
+}
+.main .list-house {
+    font-size: 0px;
+    width: 84%;
+}
+
+.main .list-house .list-house-item>h3 {
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+}
+
+.main .container-about {
+    width: 84%;
+}
+
+.main .list-house .list-house-item {
+    width: calc(100%/4);
+}
+
+.main .list-house .list-house-item>img {
+    width: 100%;
+}
+
+.main .container-about .about-cty {
+    width: 33%;
+}
+
+.main .container-about .about-cty>img {
+    width: 100%;
+}
+
+.main .container-about>p {
+    font-size: 30px;
+    text-align: left;
+}
+
+.main .container-about .about-cty>h2 {
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+    color: #fff;
+    font-size: 24px;
+}
+
+.footer {
+    background-color: #ff0;
+    margin: 40px 0 0 0;
+}
+.container-list-footer{
+    width: 84%;
+    display: flex;
+}
+.container-list-footer .item-footer{
+    width: 33%;
+    margin-bottom: 10px;
+}
+.footer ul {
+    padding: 20px 5px 20px 0;
+}
+
+.footer li {
+    list-style: none;
+    line-height: 20px;
+}
+
+.footer a {
+    font-weight: bold;
+    text-decoration: none;
+    color: #000;
+}
+a:hover { opacity: 0.7; }

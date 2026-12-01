@@ -1,0 +1,103 @@
+:root{
+    --primary-color:#ee4d2d;
+    --with-content: 1200px;
+    --white-color: #fff;
+}
+*{
+    margin: 0;
+    padding: 0;
+    font-family: inherit, sans-serif;
+}
+.header{
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu-list{
+    display: flex;
+    list-style-type: none;
+    background-color: var(--primary-color);
+    padding: 15px 25px;
+    border-radius: 24px;
+}
+.menu-list > .menu-list-item{
+    margin: 0 10px;
+}
+.menu-list > .menu-list-item > a{
+    text-decoration: none;
+    color: var(--white-color);
+    font-weight: bold;
+}
+.active{
+    border-bottom: 2px solid var(--white-color);
+    padding-bottom: 4px;
+}
+.content{
+    padding: 10px 0;
+}
+.content-info{
+    width: var(--with-content);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 282px 50% 282px;
+    gap: 10px;
+    padding: 40px 0;
+    position: relative;
+}
+.content-info-item:last-child{
+    grid-column: 2/4;
+    grid-row: 2/5;
+}
+.content-info-item>img{
+    width: 100%;
+    height: 100%;
+}
+.content-info-item h2,p{
+    text-align: center;
+    margin-top: 16px;
+    padding: 0 50px;
+
+}
+.content-info-item>p{
+    text-align: left;
+    letter-spacing:1px;
+    text-align: justify;
+}
+.content-info-item{
+    text-align: center;
+    position: relative;
+}
+.content-info-item>.heading-2,button{
+    color: var(--primary-color);
+}
+.button{
+    margin-top: 16px;
+    padding:10px 20px;
+    border:2px solid #ee4d2d;
+    background-color: var(--white-color);
+    border-radius: 20px;
+    width:90px ;
+    cursor: pointer;
+}
+.content-info-item .title-docdao,
+.content-info-item .title-trangtri,
+.content-info-item .title-monnuong{
+    position: absolute;
+    top: -7px;
+    right: 152px;
+    width: 50%;
+    height: 35%;
+}
+.content-info-item .title-khonggian{
+    position: absolute;
+    top: -7px;
+    right: 550px;
+    width: 40%;
+    height: 20%;
+}
+.footer>img{
+    width: 100%;
+    height: 80%;
+}

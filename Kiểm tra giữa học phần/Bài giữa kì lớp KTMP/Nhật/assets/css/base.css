@@ -1,0 +1,195 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.container{
+    width: 1160px;
+    margin: 0 auto;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.full-nav{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+.full-nav .nav ul{
+    display: flex;
+    gap: 30px;
+}
+.nav a{
+    color: #000;
+}
+.nav li:first-child a{
+    color: #10b981;
+}
+.full-nav form input{
+    border: none;
+}
+.nav li{
+    padding: 10px;
+}
+.nav li:first-child{
+    background-color: #fff8ee;
+}
+.main{
+    background-color: #fff8ee;
+}
+.full-selection{
+    padding: 20px 0;
+}
+.selection-1 p{
+    color: #64748b;
+    padding: 10px 0;
+}
+.selection-1 form{
+    padding: 10px 0;
+}
+.selection-1 .order button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #10b981;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+.selection-1 .order button:last-child{
+    background-color: #fafff7 ;
+    border: 1px solid #a7f3d0;
+    color: #10b981;
+}
+.selection-1 .fruit button{
+    width: 32%;
+    margin: 0 5px;
+    padding: 10px 0;
+    border: none;
+    background-color: #fafff7;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 1px 1px 5px rgb(0 0 0 / 30%);
+}
+.selection-2{
+    margin-top: 25px;
+}
+.full-content{
+    display: flex;
+    gap: 18px;
+}
+.content-1, .content-2{
+    width: 50%;
+}
+.content-1{
+    position: relative;
+}
+.content-2{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 18px;
+}
+.full-content img{
+    width: 100%;
+    border: 1px solid #a7f3d0;
+    border-radius: 20px;
+}
+.content-1 img{
+    height: 100%;
+}
+.full-title{
+    position: absolute;
+    border-radius: 10px;
+    bottom: 20px;
+    width: 90%;
+    left: 50%;
+    transform: translateX(-50%) translateY(0);
+    transition: transform 0.35s ease;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    background: rgba(255, 255, 255, 0.6);
+}
+.title{
+    padding: 15px 20px;
+}
+.content-1 .title p{
+    padding: 5px 0;
+}
+.content-1 .title p:first-child{
+    border: 1px solid #a7f3d0;
+    width: 122px;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    color: #10b981;
+    background-color: #fff;
+}
+.content-1 .title p:nth-child(2){
+    font-weight: bold;
+    font-size: 18px;
+}
+.content-1 .title p:nth-child(3){
+    opacity: 0.6;
+}
+.title button{
+    padding: 10px 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #10b981;
+    color: #fff;
+    font-weight: bold;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.full-item{
+    background-color: #fff;
+    border-radius: 10px;
+    border: 1px solid #a7f3d0;
+    transition: transform 0.3s ease;
+}
+.content-2 .item{
+    margin: 10px;
+}
+.content-2 .item p{
+    padding: 5px 0
+}
+.content-2 .item p:nth-child(2)
+,.content-2 .item p:nth-child(4){
+    font-weight: bold;
+}
+.content-2 .item p:nth-child(3){
+    opacity: 0.6;
+}
+.content-2 .item button{
+    width: 100%;
+    padding: 10px 0 ;
+    border: 1px solid #a7f3d0;
+    border-radius: 10px;
+    background-color: #fff;
+    color: #10b981;
+    cursor: pointer;
+    font-weight: bold;
+}
+.footer .title{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    opacity: 0.6;
+}
+.fruit i{
+    color: #10b981;
+}
+.full-title:hover{
+    transform: translateX(-50%) translateY(-20px);
+}
+.full-item:hover{
+    transform: translateY(-20px);
+}
